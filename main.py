@@ -1,0 +1,3 @@
+import metodusok
+
+metodusok.egyenlet()
